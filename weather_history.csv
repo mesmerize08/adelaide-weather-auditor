@@ -2487,12 +2487,12 @@ Date,Station,Source,Forecast_Min_Temp,Forecast_Max_Temp,Forecast_Rain_Prob,Forec
 2026-12-16,Airport,Weatherzone,19.0,39.0,40.0,0.0,1.0,21.0,37.9,0.0
 2026-12-16,Mt Lofty,Open-Meteo,14.2,33.3,0.0,0.0,0.0,13.8,33.2,0.0
 2026-12-16,Mt Lofty,Weatherzone,15.3,34.2,20.0,0.0,1.0,13.8,33.2,0.0
-2026-12-17,West Terrace,Open-Meteo,16.1,27.5,0.0,0.0,0.0,14.0,29.1,0.0
-2026-12-17,West Terrace,Weatherzone,20.0,30.0,5.0,0.0,1.0,14.0,29.1,0.0
+2026-12-17,West Terrace,Open-Meteo,16.1,27.5,0.0,0.0,0.0,14.0,27.9,0.0
+2026-12-17,West Terrace,Weatherzone,20.0,30.0,5.0,0.0,1.0,14.0,27.9,0.0
 2026-12-17,Airport,Open-Meteo,16.4,27.8,0.0,0.0,0.0,16.3,28.3,0.0
 2026-12-17,Airport,Weatherzone,20.0,29.0,5.0,0.0,1.0,16.3,28.3,0.0
-2026-12-17,Mt Lofty,Open-Meteo,10.8,22.8,0.0,0.0,0.0,,,
-2026-12-17,Mt Lofty,Weatherzone,18.0,24.0,5.0,0.0,1.0,,,
+2026-12-17,Mt Lofty,Open-Meteo,10.8,22.8,0.0,0.0,0.0,10.5,23.1,0.0
+2026-12-17,Mt Lofty,Weatherzone,18.0,24.0,5.0,0.0,1.0,10.5,23.1,0.0
 2026-12-18,West Terrace,Open-Meteo,14.3,26.6,0.0,0.0,0.0,,,
 2026-12-18,West Terrace,Weatherzone,14.0,29.0,5.0,0.0,1.0,,,
 2026-12-18,Airport,Open-Meteo,14.5,26.9,0.0,0.0,0.0,,,
